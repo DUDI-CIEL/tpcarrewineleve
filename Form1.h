@@ -1,2 +1,2 @@
-// Question 13 : pcarre1->Animer(this, largeur, hauteur);
-// dx/dy sont inverses au contact des bords.
+// Question 14 : pcarre2 ajoute (taille et couleur differentes) et anime
+// dans timer1_Tick comme pcarre1.
