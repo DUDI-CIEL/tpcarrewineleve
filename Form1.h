@@ -1,2 +1,2 @@
-// Question 11 : timer1_Tick toutes les 25 ms :
-// pcarre1->Effacer(this); pcarre1->Deplacer('s', 1); pcarre1->Dessiner(this);
+// Question 12 : timer1_Tick appelle uniquement pcarre1->Animer(this);
+// dx et dy sont des attributs de CCarre, initialises a 1.
