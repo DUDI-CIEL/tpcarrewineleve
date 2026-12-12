@@ -1,3 +1,2 @@
-// Question 10 : dans le constructeur Form1(void), pcarre1 est place
-// et dimensionne avec les methodes Setsx, Setsy et SetCote
-// (voir Form1.h, version complete a l'etape finale).
+// Question 11 : timer1_Tick toutes les 25 ms :
+// pcarre1->Effacer(this); pcarre1->Deplacer('s', 1); pcarre1->Dessiner(this);
